@@ -74,7 +74,7 @@
             "open_issues": 183,
             "owner": "charlesq34",
             "repo": "pointnet2",
-            "stars": 3723,
+            "stars": 3722,
             "topics": [
               "3d-shape",
               "classification",
@@ -2411,7 +2411,7 @@
             "open_issues": 7,
             "owner": "VCCIV",
             "repo": "BLVD",
-            "stars": 174,
+            "stars": 175,
             "topics": []
           },
           "first_seen": "2026-08-29T00:00:20.524Z"
@@ -4161,7 +4161,7 @@
             "open_issues": 7,
             "owner": "VCCIV",
             "repo": "BLVD",
-            "stars": 174,
+            "stars": 175,
             "topics": []
           },
           "first_seen": "2026-08-29T00:00:20.524Z"
@@ -4234,7 +4234,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:24:29.186Z",
+    "last_updated": "2026-11-28T22:07:17.088Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of papers and datasets about point cloud analysis (processing)",
