@@ -133,7 +133,7 @@
             "open_issues": 0,
             "owner": "LiangliangNan",
             "repo": "PolyFit",
-            "stars": 840,
+            "stars": 841,
             "topics": [
               "hypothesis-and-selection",
               "linear-integer-programming",
@@ -645,7 +645,7 @@
             "open_issues": 30,
             "owner": "wentaoyuan",
             "repo": "pcn",
-            "stars": 488,
+            "stars": 489,
             "topics": [
               "3d-reconstruction",
               "computer-vision",
@@ -1051,7 +1051,7 @@
             "open_issues": 3,
             "owner": "cgtuebingen",
             "repo": "Flex-Convolution",
-            "stars": 119,
+            "stars": 118,
             "topics": [
               "3d-point-clouds",
               "cuda",
@@ -1469,7 +1469,7 @@
             "open_issues": 236,
             "owner": "NVIDIA",
             "repo": "MinkowskiEngine",
-            "stars": 2974,
+            "stars": 2973,
             "topics": [
               "3d-convolutional-network",
               "3d-vision",
@@ -1825,7 +1825,7 @@
             "open_issues": 5,
             "owner": "zgojcic",
             "repo": "3DSmoothNet",
-            "stars": 517,
+            "stars": 518,
             "topics": []
           },
           "first_seen": "2026-08-29T00:00:20.524Z"
@@ -4137,7 +4137,7 @@
             "open_issues": 58,
             "owner": "niessner",
             "repo": "Matterport",
-            "stars": 1273,
+            "stars": 1275,
             "topics": [
               "3d-reconstruction",
               "semantic-scene-understanding"
@@ -4234,7 +4234,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:08:30.571Z",
+    "last_updated": "2026-12-01T05:44:57.186Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of papers and datasets about point cloud analysis (processing)",
@@ -4246,7 +4246,7 @@
       "open_issues": 3,
       "owner": "Yochengliu",
       "repo": "awesome-point-cloud-analysis",
-      "stars": 4234,
+      "stars": 4235,
       "topics": [
         "3d-graphics",
         "3d-reconstruction",
