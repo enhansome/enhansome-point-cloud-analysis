@@ -46,7 +46,7 @@
             "open_issues": 186,
             "owner": "charlesq34",
             "repo": "pointnet",
-            "stars": 5504,
+            "stars": 5505,
             "topics": [
               "classification",
               "geometry-processing",
@@ -74,7 +74,7 @@
             "open_issues": 183,
             "owner": "charlesq34",
             "repo": "pointnet2",
-            "stars": 3722,
+            "stars": 3724,
             "topics": [
               "3d-shape",
               "classification",
@@ -232,7 +232,7 @@
             "open_issues": 1,
             "owner": "manzilzaheer",
             "repo": "DeepSets",
-            "stars": 324,
+            "stars": 325,
             "topics": []
           },
           "first_seen": "2026-08-29T00:00:20.524Z"
@@ -426,7 +426,7 @@
             "open_issues": 40,
             "owner": "RobustFieldAutonomyLab",
             "repo": "LeGO-LOAM",
-            "stars": 2772,
+            "stars": 2773,
             "topics": [
               "gtsam",
               "ieee",
@@ -510,7 +510,7 @@
             "open_issues": 92,
             "owner": "charlesq34",
             "repo": "frustum-pointnets",
-            "stars": 1674,
+            "stars": 1673,
             "topics": [
               "3d",
               "deep-learning",
@@ -1592,7 +1592,7 @@
             "open_issues": 88,
             "owner": "facebookresearch",
             "repo": "votenet",
-            "stars": 1762,
+            "stars": 1761,
             "topics": [
               "3d",
               "deep-learning",
@@ -1620,7 +1620,7 @@
             "open_issues": 4,
             "owner": "QingyongHu",
             "repo": "SoTA-Point-Cloud",
-            "stars": 1631,
+            "stars": 1630,
             "topics": [
               "3d-classification",
               "3d-deep-learning",
@@ -1671,7 +1671,7 @@
             "open_issues": 30,
             "owner": "mileyan",
             "repo": "pseudo_lidar",
-            "stars": 1008,
+            "stars": 1007,
             "topics": []
           },
           "first_seen": "2026-08-29T00:00:20.524Z"
@@ -1956,7 +1956,7 @@
             "open_issues": 12,
             "owner": "yifita",
             "repo": "DSS",
-            "stars": 446,
+            "stars": 447,
             "topics": [
               "differentiable-renderer",
               "differentiable-rendering",
@@ -2006,7 +2006,7 @@
             "open_issues": 20,
             "owner": "Yochengliu",
             "repo": "Relation-Shape-CNN",
-            "stars": 422,
+            "stars": 421,
             "topics": [
               "3d-convolutional-network",
               "3d-graphics",
@@ -3609,7 +3609,7 @@
             "open_issues": 192,
             "owner": "QingyongHu",
             "repo": "RandLA-Net",
-            "stars": 1572,
+            "stars": 1573,
             "topics": [
               "3d-vision",
               "computer-vision",
@@ -3762,7 +3762,7 @@
             "open_issues": 11,
             "owner": "layumi",
             "repo": "person-reid-3d",
-            "stars": 271,
+            "stars": 270,
             "topics": [
               "3d",
               "dukemtmc-reid",
@@ -4234,7 +4234,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:44:57.186Z",
+    "last_updated": "2026-12-02T13:04:10.455Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of papers and datasets about point cloud analysis (processing)",
